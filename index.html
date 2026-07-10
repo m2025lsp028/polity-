@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Polity — An Explainer Video</title>
+  <meta name="description" content="An animated explainer video about polity: what a polity is, forms of government, the three organs of government, separation of powers, the rule of law, and citizen participation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="stage" role="application" aria-label="Polity explainer video">
+    <!-- The "video" canvas where scenes are rendered -->
+    <section class="screen" id="screen" aria-live="polite">
+
+      <!-- Scene 0: Title -->
+      <article class="scene" data-scene="0">
+        <div class="bg bg-title"></div>
+        <div class="scene-inner center">
+          <div class="badge">CIVICS · EXPLAINED</div>
+          <h1 class="title-xl">What is a <span class="accent">Polity</span>?</h1>
+          <p class="subtitle">How people organise themselves to live together, make decisions, and share power.</p>
+          <div class="chip-row">
+            <span class="chip">🏛️ Government</span>
+            <span class="chip">⚖️ Law</span>
+            <span class="chip">🗳️ Citizens</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Scene 1: Definition -->
+      <article class="scene" data-scene="1">
+        <div class="bg bg-blue"></div>
+        <div class="scene-inner">
+          <h2 class="title-lg">A polity is an <span class="accent">organised society</span></h2>
+          <p class="lead">
+            A <strong>polity</strong> is any group of people organised under a single form of
+            government or authority — a city, a state, or a nation. It is the framework
+            that turns a crowd into a community with shared rules.
+          </p>
+          <div class="grow-diagram" aria-hidden="true">
+            <div class="dot-cluster">
+              <span class="person">🧍</span><span class="person">🧍</span><span class="person">🧍</span>
+              <span class="person">🧍</span><span class="person">🧍</span><span class="person">🧍</span>
+            </div>
+            <div class="arrow">➜</div>
+            <div class="structure">🏛️<span class="structure-label">A Polity</span></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Scene 2: Forms of government -->
+      <article class="scene" data-scene="2">
+        <div class="bg bg-purple"></div>
+        <div class="scene-inner">
+          <h2 class="title-lg">Who holds the <span class="accent">power</span>?</h2>
+          <p class="lead">Polities differ by <em>where authority sits</em>. Here are the main forms:</p>
+          <div class="cards">
+            <div class="card" style="--i:0">
+              <div class="card-icon">🗳️</div>
+              <h3>Democracy</h3>
+              <p>Power rests with the people, exercised through elected representatives.</p>
+            </div>
+            <div class="card" style="--i:1">
+              <div class="card-icon">👑</div>
+              <h3>Monarchy</h3>
+              <p>Authority is held by a single ruler, often inherited.</p>
+            </div>
+            <div class="card" style="--i:2">
+              <div class="card-icon">🏛️</div>
+              <h3>Republic</h3>
+              <p>Public matters are the concern of citizens; the head of state is elected.</p>
+            </div>
+            <div class="card" style="--i:3">
+              <div class="card-icon">⚙️</div>
+              <h3>Oligarchy</h3>
+              <p>Power is concentrated in a small, privileged group.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Scene 3: Three organs -->
+      <article class="scene" data-scene="3">
+        <div class="bg bg-teal"></div>
+        <div class="scene-inner">
+          <h2 class="title-lg">The three <span class="accent">organs</span> of government</h2>
+          <p class="lead">A modern polity usually splits its work into three branches:</p>
+          <div class="organs">
+            <div class="organ" style="--i:0">
+              <div class="organ-icon">📜</div>
+              <h3>Legislature</h3>
+              <p><strong>Makes</strong> the laws.</p>
+            </div>
+            <div class="organ" style="--i:1">
+              <div class="organ-icon">🏢</div>
+              <h3>Executive</h3>
+              <p><strong>Implements</strong> the laws.</p>
+            </div>
+            <div class="organ" style="--i:2">
+              <div class="organ-icon">⚖️</div>
+              <h3>Judiciary</h3>
+              <p><strong>Interprets</strong> the laws.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Scene 4: Separation of powers -->
+      <article class="scene" data-scene="4">
+        <div class="bg bg-orange"></div>
+        <div class="scene-inner center">
+          <h2 class="title-lg">Separation of <span class="accent">powers</span></h2>
+          <p class="lead narrow">
+            Each branch keeps the others in check. No single organ can seize
+            total control — this balance protects citizens from the abuse of power.
+          </p>
+          <div class="triangle" aria-hidden="true">
+            <div class="node node-a">📜<span>Legislature</span></div>
+            <div class="node node-b">🏢<span>Executive</span></div>
+            <div class="node node-c">⚖️<span>Judiciary</span></div>
+            <svg class="triangle-lines" viewBox="0 0 300 260" preserveAspectRatio="xMidYMid meet">
+              <line x1="150" y1="40" x2="55" y2="210" />
+              <line x1="150" y1="40" x2="245" y2="210" />
+              <line x1="55" y1="210" x2="245" y2="210" />
+            </svg>
+          </div>
+        </div>
+      </article>
+
+      <!-- Scene 5: Rule of law -->
+      <article class="scene" data-scene="5">
+        <div class="bg bg-indigo"></div>
+        <div class="scene-inner center">
+          <div class="gavel">⚖️</div>
+          <h2 class="title-lg">The <span class="accent">rule of law</span></h2>
+          <p class="lead narrow">
+            In a healthy polity, everyone — including those who govern — is
+            equal before the law. Rules are known, applied fairly, and no one is above them.
+          </p>
+        </div>
+      </article>
+
+      <!-- Scene 6: Citizen participation -->
+      <article class="scene" data-scene="6">
+        <div class="bg bg-green"></div>
+        <div class="scene-inner">
+          <h2 class="title-lg">Citizens make it <span class="accent">work</span></h2>
+          <p class="lead">A polity stays alive through active citizens who:</p>
+          <ul class="checks">
+            <li style="--i:0">🗳️ Vote and choose their representatives</li>
+            <li style="--i:1">🗣️ Speak, debate, and hold leaders accountable</li>
+            <li style="--i:2">🤝 Respect the rights of others</li>
+            <li style="--i:3">📢 Participate in the life of the community</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Scene 7: Recap / End -->
+      <article class="scene" data-scene="7">
+        <div class="bg bg-title"></div>
+        <div class="scene-inner center">
+          <div class="badge">RECAP</div>
+          <h2 class="title-lg">A polity is people, <span class="accent">organised</span></h2>
+          <div class="recap-grid">
+            <span>🏛️ A society under one authority</span>
+            <span>🗳️ Different forms of government</span>
+            <span>⚖️ Three organs, balanced</span>
+            <span>🤝 Powered by its citizens</span>
+          </div>
+          <p class="subtitle">Thanks for watching!</p>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- Progress + subtitle bar -->
+    <div class="caption" id="caption" aria-live="polite"></div>
+
+    <!-- Controls -->
+    <div class="controls" role="group" aria-label="Playback controls">
+      <button id="playBtn" class="btn btn-primary" aria-label="Play or pause">
+        <span class="icon-play">▶</span>
+        <span class="icon-pause">❚❚</span>
+      </button>
+      <button id="prevBtn" class="btn" aria-label="Previous scene">⏮</button>
+      <button id="nextBtn" class="btn" aria-label="Next scene">⏭</button>
+
+      <div class="progress" id="progress" role="slider" aria-label="Timeline" aria-valuemin="0" aria-valuemax="100" tabindex="0">
+        <div class="progress-fill" id="progressFill"></div>
+        <div class="markers" id="markers"></div>
+      </div>
+
+      <span class="time" id="time">0:00 / 0:00</span>
+
+      <button id="muteBtn" class="btn" aria-label="Toggle narration" title="Toggle narration">
+        <span class="icon-sound">🔊</span>
+        <span class="icon-mute">🔇</span>
+      </button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
