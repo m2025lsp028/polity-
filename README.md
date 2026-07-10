@@ -77,3 +77,48 @@ The video will be live at your Pages URL.
 - Captions are always visible and announced via `aria-live`.
 - Full keyboard support for playback.
 - Respects `prefers-reduced-motion`.
+
+
+---
+
+## 🎬 Hindi video (downloadable MP4)
+
+In addition to the browser-based player, this repo includes a **ready-to-download
+narrated video** about the Indian Constitution and its important Articles:
+
+- **File:** [`polity_explainer_hindi.mp4`](polity_explainer_hindi.mp4)
+- **Language:** Hindi, with clear female voice narration
+- **Format:** 1920×1080 (Full HD), H.264 + AAC, ~3 minutes
+
+### What the video covers (in Hindi)
+
+- संविधान क्या है और यह कब लागू हुआ (what the Constitution is, when it came into force)
+- अनुच्छेद, भाग और अनुसूचियों की संख्या (395 → ~448 articles, 22 → 25 parts, 8 → 12 schedules)
+- मौलिक अधिकार — भाग 3, अनुच्छेद 12–35 (Fundamental Rights)
+- महत्वपूर्ण अनुच्छेद: 14, 19, 21, 21A, 32, 44, 51A, 368, 370
+- नीति-निदेशक तत्व और मौलिक कर्तव्य (DPSP & Fundamental Duties)
+- सारांश (recap)
+
+### How to get it
+
+Download it from the repo (open the file on GitHub and click **Download**), or
+clone the repo. You can then play it in any video player, or upload it to
+YouTube / WhatsApp / a presentation.
+
+### Regenerating / editing the video
+
+The video is produced by a script that renders Hindi slides with Chromium and
+generates narration with Google Text-to-Speech:
+
+```bash
+pip install gTTS imageio-ffmpeg playwright
+python -m playwright install chromium
+python video/generate_video.py
+```
+
+To change the content or narration, edit the `SCENES` list at the top of
+[`video/generate_video.py`](video/generate_video.py) and re-run it.
+
+> Narration uses gTTS (Google Text-to-Speech), which requires an internet
+> connection when generating the audio. The generated `.mp4` needs no internet
+> to play.
